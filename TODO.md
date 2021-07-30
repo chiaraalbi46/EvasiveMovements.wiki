@@ -1,0 +1,5 @@
+- Preparare video (tagli etc)
+- Capire come estrarre le matrici di trasformazione (rotazione, vettore traslazione) frame per frame/ rispetto al reference frame ---> una volta capito il meccanismo dovremmo applicare queste trasformazioni ai punti desiderati e creare i file di traiettorie (con past, present, future) 
+- Attenzione a linkare sempre frame e coordinate tracciate (punti che restituisce getPosition chiamato su camera_pose...)
+- Lo script dovrà essere dinamico - dovrà essere possibile selezionare il frame rispetto a cui si vuole riferirsi e specificare quanti punti si vuole avere rispetto al sistema di riferimento del frame scelto, nel passato e nel futuro
+- Studiare architettura rete (basandosi sul progetto AutonomusDriving + Report) 
